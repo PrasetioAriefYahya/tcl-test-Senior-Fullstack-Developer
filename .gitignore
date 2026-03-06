@@ -1,0 +1,12 @@
+# Backend
+backend/.env
+backend/main
+backend/*.exe
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
